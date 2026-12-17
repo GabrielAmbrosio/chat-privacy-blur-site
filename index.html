@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Chat Privacy Blur — Hide your chats. Read only what matters.</title>
-  <meta name="description" content="Chrome extension that blurs chats, names, photos and messages on WhatsApp Web. Reveal only what you want to read. You choose what to hide. No account, no tracking.">
+  <meta name="description" content="Chrome extension that blurs chats, names and messages on WhatsApp Web, ChatGPT, Gemini and Claude. Reveal only what you want to read. Free on WhatsApp, Pro for AI chats. No account, no tracking.">
   <meta property="og:title" content="Chat Privacy Blur — Hide your chats. Read only what matters.">
-  <meta property="og:description" content="Blur chats, names, photos and messages on WhatsApp Web. Reveal only what you want to read. Free Chrome extension.">
+  <meta property="og:description" content="Blur your chats on WhatsApp Web, ChatGPT, Gemini and Claude before you share your screen. Free on WhatsApp, Pro for AI chats.">
   <meta property="og:image" content="assets/share-card.png">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
@@ -38,10 +38,10 @@
           <span class="eyebrow"><span class="dot"></span> <span data-l="es">Extensión gratuita de Chrome</span><span data-l="en">Free Chrome extension</span></span>
           <h1 data-l="es">Tapá tus chats. <span class="grad">Leé solo lo que importa.</span></h1>
           <h1 data-l="en">Hide your chats. <span class="grad">Read only what matters.</span></h1>
-          <p class="lead" data-l="es">Chat Privacy Blur desenfoca la lista de chats, los nombres, las fotos y los mensajes de WhatsApp Web, para que nadie lea por encima de tu hombro. Vos elegís qué tapar y qué revelar.</p>
-          <p class="lead" data-l="en">Chat Privacy Blur blurs the chat list, names, photos and messages on WhatsApp Web, so nobody reads over your shoulder. You choose what to hide and what to reveal.</p>
+          <p class="lead" data-l="es">Chat Privacy Blur desenfoca la lista de chats, los nombres, las fotos y los mensajes de WhatsApp Web, ChatGPT, Gemini y Claude, para que nadie lea por encima de tu hombro ni en tu pantalla compartida. Vos elegís qué tapar y qué revelar.</p>
+          <p class="lead" data-l="en">Chat Privacy Blur blurs the chat list, names, photos and messages on WhatsApp Web, ChatGPT, Gemini and Claude, so nobody reads over your shoulder or on your shared screen. You choose what to hide and what to reveal.</p>
           <div class="cta-row">
-            <a class="btn btn-primary" data-cws href="#get"><span data-l="es">Agregar a Chrome — es gratis</span><span data-l="en">Add to Chrome — it's free</span></a>
+            <a class="btn btn-primary" data-cws href="#get"><span data-l="es">Agregar a Chrome — gratis en WhatsApp</span><span data-l="en">Add to Chrome — free on WhatsApp</span></a>
             <a class="btn btn-ghost" href="#features"><span data-l="es">Ver qué hace</span><span data-l="en">See what it does</span></a>
           </div>
           <p class="cta-note" data-cws-soon><span data-l="es">Disponible muy pronto en el Chrome Web Store.</span><span data-l="en">Coming very soon to the Chrome Web Store.</span></p>
@@ -75,6 +75,14 @@
         <p class="sub" data-l="es">Cada cosa se prende y se apaga por separado, y se configura desde el ícono de la extensión.</p>
         <p class="sub" data-l="en">Everything toggles separately and is configured from the extension icon.</p>
         <div class="grid">
+          <div class="card"><div class="ico">🤖</div>
+            <h3 data-l="es">ChatGPT, Gemini y Claude <span class="tag pro-only">Pro</span></h3><h3 data-l="en">ChatGPT, Gemini and Claude <span class="tag pro-only">Pro</span></h3>
+            <p data-l="es">Tapa el historial lateral (los títulos delatan de qué hablás), las respuestas anteriores y la caja de escribir. Cada sitio lo activás vos y Chrome pide permiso solo para ese sitio. Claude está en beta.</p>
+            <p data-l="en">Hides the sidebar history (titles give away what you talk about), earlier replies and the message box. You turn each site on yourself and Chrome asks permission for that site only. Claude is in beta.</p></div>
+          <div class="card"><div class="ico">🗝️</div>
+            <h3 data-l="es">Claves de API y tokens <span class="tag pro-only">Pro</span></h3><h3 data-l="en">API keys and tokens <span class="tag pro-only">Pro</span></h3>
+            <p data-l="es">Detecta y tapa claves de API, tokens, JWT y llaves privadas que pegues en un chat, para que no queden a la vista al compartir pantalla.</p>
+            <p data-l="en">Detects and hides API keys, tokens, JWTs and private keys you paste into a chat, so they are not on display when you share your screen.</p></div>
           <div class="card"><div class="ico">💬</div>
             <h3 data-l="es">Sector por sector</h3><h3 data-l="en">Sector by sector</h3>
             <p data-l="es">Lista de chats (cada conversación por separado), encabezado con nombre y número, mensajes anteriores, último mensaje, imágenes y caja de escribir.</p>
@@ -184,13 +192,14 @@
           </div>
           <div class="card pro-only">
             <h3>Pro</h3>
-            <div class="big" data-l="es">Pago único</div><div class="big" data-l="en">One-time payment</div>
+            <div class="big" data-l="es">$4.99 <small>pago único</small></div><div class="big" data-l="en">$4.99 <small>one-time payment</small></div>
             <ul data-l="es">
-              <li>Todo lo gratuito</li><li>Excepciones ilimitadas</li><li>Perfiles ilimitados</li><li>Palabras propias a tapar</li><li>Bloqueo por inactividad y al salir de la ventana</li><li>Modo negro</li>
+              <li>Todo lo gratuito</li><li>ChatGPT, Gemini y Claude (beta)</li><li>Detección de claves de API y tokens</li><li>Excepciones ilimitadas</li><li>Perfiles ilimitados</li><li>Palabras propias a tapar</li><li>Bloqueo por inactividad y al salir de la ventana</li><li>Modo negro</li>
               <li>Ocultar el título de la pestaña</li><li>Selectores CSS propios</li><li>Presets Máxima y Pantalla</li>
             </ul>
+            <p><a class="btn btn-primary" href="https://buy.polar.sh/polar_cl_VkSdc4DlgScHstx5pkeAE26ZVXZG1ib4dZ6Cx038Ab3" rel="noopener"><span data-l="es">Comprar Pro — $4.99</span><span data-l="en">Buy Pro — $4.99</span></a></p>
             <ul data-l="en">
-              <li>Everything in Free</li><li>Unlimited exceptions</li><li>Unlimited profiles</li><li>Your own words to blur</li><li>Idle and on-leave lock</li><li>Black-out mode</li>
+              <li>Everything in Free</li><li>ChatGPT, Gemini and Claude (beta)</li><li>API key and token detection</li><li>Unlimited exceptions</li><li>Unlimited profiles</li><li>Your own words to blur</li><li>Idle and on-leave lock</li><li>Black-out mode</li>
               <li>Hide the tab title</li><li>Your own CSS selectors</li><li>Maximum and Screen share presets</li>
             </ul>
           </div>
@@ -207,8 +216,11 @@
           <p data-l="es">Sí, por ahora todo está incluido y es gratis.</p>
           <p data-l="en">Yes, for now everything is included and free.</p></details>
         <details class="pro-only"><summary><span data-l="es">¿Es gratis? ¿Qué agrega Pro?</span><span data-l="en">Is it free? What does Pro add?</span></summary>
-          <p data-l="es">Lo esencial es gratis para siempre: todos los sectores, reveal por mouse, clic o tecla, bloqueo rápido y reparación automática. Pro (pago único) suma excepciones y perfiles ilimitados (gratis hasta 2), palabras propias a tapar, bloqueo por inactividad y al salir de la ventana, modo negro, ocultar el título de la pestaña, selectores propios y los presets Máxima y Pantalla.</p>
-          <p data-l="en">The essentials are free forever: all sectors, reveal by mouse, click or key, quick lock and self-repair. Pro (one-time payment) adds unlimited exceptions and profiles (free up to 2), your own words to blur, idle and on-leave lock, black-out mode, hiding the tab title, your own selectors and the Maximum and Screen share presets.</p></details>
+          <p data-l="es">Lo esencial es gratis para siempre: todos los sectores, reveal por mouse, clic o tecla, bloqueo rápido y reparación automática. Pro (pago único, $4.99) suma ChatGPT, Gemini y Claude (beta), detección de claves de API y tokens, excepciones y perfiles ilimitados (gratis hasta 2), palabras propias a tapar, bloqueo por inactividad y al salir de la ventana, modo negro, ocultar el título de la pestaña, selectores propios y los presets Máxima y Pantalla.</p>
+          <p data-l="en">The essentials are free forever: all sectors, reveal by mouse, click or key, quick lock and self-repair. Pro (one-time payment, $4.99) adds ChatGPT, Gemini and Claude (beta), API key and token detection, unlimited exceptions and profiles (free up to 2), your own words to blur, idle and on-leave lock, black-out mode, hiding the tab title, your own selectors and the Maximum and Screen share presets.</p></details>
+        <details class="pro-only"><summary><span data-l="es">¿Funciona con ChatGPT, Gemini y Claude?</span><span data-l="en">Does it work with ChatGPT, Gemini and Claude?</span></summary>
+          <p data-l="es">Sí, con Pro. Desde el popup activás cada sitio y Chrome te pide permiso solo para ese sitio, así que la extensión no puede leer ningún otro. Tapa el historial lateral, las respuestas anteriores y la caja de escribir, y detecta claves de API y tokens que pegues en un chat. ChatGPT y Gemini están verificados; Claude está en beta. Tampoco envía tus conversaciones a ningún lado.</p>
+          <p data-l="en">Yes, with Pro. From the popup you turn on each site and Chrome asks permission for that site only, so the extension cannot read any other. It hides the sidebar history, earlier replies and the message box, and detects API keys and tokens you paste into a chat. ChatGPT and Gemini are verified; Claude is in beta. Your conversations are never sent anywhere.</p></details>
         <details><summary><span data-l="es">¿Lee o guarda mis mensajes?</span><span data-l="en">Does it read or store my messages?</span></summary>
           <p data-l="es">No. Solo aplica un efecto visual sobre la página, dentro de tu navegador. No recolecta, guarda ni envía mensajes, contactos ni números. No usa servidores propios ni analítica. En la extensión hay una pantalla de “Actividad de red” que muestra todo lo que hace fuera del navegador.</p>
           <p data-l="en">No. It only applies a visual effect to the page, inside your browser. It does not collect, store or send messages, contacts or numbers. No own servers, no analytics. The extension has a “Network activity” screen that shows everything it does outside the browser.</p></details>
@@ -240,8 +252,8 @@
           <p data-l="es">La extensión prueba varios selectores y, si fallan, detecta los elementos por su estructura. El popup te muestra qué se detecta. Si algo se rompe, se corrige con una actualización.</p>
           <p data-l="en">The extension tries several selectors and, if they fail, detects elements by structure. The popup shows what is detected. If something breaks, it is fixed with an update.</p></details>
         <details><summary><span data-l="es">¿Funciona en el celular o en la app de escritorio?</span><span data-l="en">Does it work on mobile or the desktop app?</span></summary>
-          <p data-l="es">No. Es una extensión de navegador: funciona en WhatsApp Web (web.whatsapp.com) con Chrome, Edge o Brave en computadora.</p>
-          <p data-l="en">No. It is a browser extension: it works on WhatsApp Web (web.whatsapp.com) with Chrome, Edge or Brave on a computer.</p></details>
+          <p data-l="es">No. Es una extensión de navegador: funciona en WhatsApp Web (web.whatsapp.com) y, con Pro, en ChatGPT, Gemini y Claude, con Chrome, Edge o Brave en computadora.</p>
+          <p data-l="en">No. It is a browser extension: it works on WhatsApp Web (web.whatsapp.com) and, with Pro, on ChatGPT, Gemini and Claude, with Chrome, Edge or Brave on a computer.</p></details>
         <details><summary><span data-l="es">¿En qué idiomas está la extensión?</span><span data-l="en">Which languages does the extension support?</span></summary>
           <p data-l="es">En 13: español, inglés, portugués (Brasil), ruso, chino simplificado, japonés, francés, alemán, italiano, hindi, árabe, indonesio y turco. Podés cambiarlo desde el popup o dejarlo en Auto, que sigue el idioma de tu navegador.</p>
           <p data-l="en">13: Spanish, English, Portuguese (Brazil), Russian, Simplified Chinese, Japanese, French, German, Italian, Hindi, Arabic, Indonesian and Turkish. Change it from the popup or leave it on Auto, which follows your browser's language.</p></details>
@@ -268,7 +280,7 @@
         <h2 data-l="es">Tu privacidad, a tu manera</h2><h2 data-l="en">Your privacy, your way</h2>
         <p class="sub" style="margin-inline:auto" data-l="es">Instalala y dejá de preocuparte por quién mira tu pantalla.</p>
         <p class="sub" style="margin-inline:auto" data-l="en">Install it and stop worrying about who is looking at your screen.</p>
-        <a class="btn btn-primary" data-cws href="#get"><span data-l="es">Agregar a Chrome — es gratis</span><span data-l="en">Add to Chrome — it's free</span></a>
+        <a class="btn btn-primary" data-cws href="#get"><span data-l="es">Agregar a Chrome — gratis en WhatsApp</span><span data-l="en">Add to Chrome — free on WhatsApp</span></a>
         <p class="cta-note" data-cws-soon><span data-l="es">Disponible muy pronto en el Chrome Web Store.</span><span data-l="en">Coming very soon to the Chrome Web Store.</span></p>
       </div>
     </section>
